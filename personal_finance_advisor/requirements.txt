@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+pandas
+scikit-learn
+sqlalchemy
+alembic
+python-dotenv
+requests
+pytest
+openai

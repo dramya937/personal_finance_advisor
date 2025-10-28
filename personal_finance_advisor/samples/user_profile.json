@@ -1,0 +1,10 @@
+{
+  "user_id": "user_01",
+  "age": 32,
+  "household_size": 1,
+  "risk_profile": "moderate",
+  "goals": [
+    "emergency_fund",
+    "retirement"
+  ]
+}

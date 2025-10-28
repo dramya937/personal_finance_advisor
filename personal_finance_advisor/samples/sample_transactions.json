@@ -1,0 +1,32 @@
+[
+  {
+    "transaction_id": "tx_0001",
+    "account_id": "acc_01",
+    "timestamp": "2025-10-01T08:42:00-05:00",
+    "amount": -72.45,
+    "currency": "USD",
+    "raw_description": "STARBUCKS 12345",
+    "merchant": "Starbucks",
+    "type": "debit"
+  },
+  {
+    "transaction_id": "tx_0002",
+    "account_id": "acc_01",
+    "timestamp": "2025-10-01T09:00:00-05:00",
+    "amount": 3200.0,
+    "currency": "USD",
+    "raw_description": "ACME PAYROLL",
+    "merchant": "Employer Inc",
+    "type": "credit"
+  },
+  {
+    "transaction_id": "tx_0003",
+    "account_id": "acc_01",
+    "timestamp": "2025-10-03T12:00:00-05:00",
+    "amount": -1200.0,
+    "currency": "USD",
+    "raw_description": "RENT PAYMENT",
+    "merchant": "Landlord",
+    "type": "debit"
+  }
+]
